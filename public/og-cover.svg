@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f7f1e7"/>
+  <circle cx="160" cy="80" r="260" fill="#315f53" opacity=".07"/>
+  <circle cx="1080" cy="600" r="290" fill="#a63b2d" opacity=".06"/>
+  <rect x="44" y="44" width="1112" height="542" rx="8" fill="none" stroke="#d9cdbb" stroke-width="2"/>
+  <rect x="62" y="62" width="1076" height="506" rx="6" fill="none" stroke="#a63b2d" stroke-width="4"/>
+  <text x="110" y="150" font-size="34" font-weight="700" letter-spacing="9" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#315f53">灵 宠 命 书</text>
+  <text x="110" y="270" font-size="62" font-weight="700" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#292721">你家毛孩子</text>
+  <text x="110" y="350" font-size="62" font-weight="700" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#292721">是什么五行性格？</text>
+  <text x="112" y="430" font-size="27" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#777067">生辰排盘 · 行为观察 · 专属命书</text>
+  <g transform="translate(835 145)">
+    <rect width="230" height="230" rx="8" fill="#a63b2d"/>
+    <rect x="9" y="9" width="212" height="212" rx="5" fill="none" stroke="#f4cbbd" stroke-width="3"/>
+    <text x="115" y="157" text-anchor="middle" font-size="132" font-weight="700" font-family="serif" fill="#fff9ee">灵</text>
+  </g>
+  <text x="835" y="430" font-size="24" letter-spacing="5" font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#a63b2d">木 · 火 · 土 · 金 · 水</text>
+</svg>
